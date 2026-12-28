@@ -1,15 +1,17 @@
 {
- "commits": 140,
+ "commits": 139,
  "pull_requests": 9,
  "repositories": 9,
  "contributions": 158,
  "languages": {
-  "Python": 950000,
-  "TypeScript": 387200,
-  "CSS": 132800,
-  "JavaScript": 72600,
-  "HTML": 13800,
-  "PLpgSQL": 12600
+  "Python": 949834,
+  "TypeScript": 387995,
+  "CSS": 132799,
+  "JavaScript": 72647,
+  "HTML": 13795,
+  "PLpgSQL": 6254,
+  "Makefile": 5005,
+  "Dockerfile": 4226
  },
  "days": {
   "2025-12-28": 0,
@@ -398,7 +400,7 @@
   [
    "2026-12-07",
    "Project-1",
-   "Add the public read API"
+   "Load real plans through a temporary table and upsert on plan_id"
   ]
  ],
  "updated": "2026-12-28"
