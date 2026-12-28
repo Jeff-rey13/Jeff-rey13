@@ -1,0 +1,33 @@
+name: Redraw profile
+
+on:
+  push:
+    branches: [main]
+    paths: ["profile.txt", "render.py", ".github/workflows/redraw.yml"]
+  workflow_dispatch: # the "Run workflow" button, for fresh stats
+
+permissions:
+  contents: write
+
+concurrency:
+  group: redraw
+
+jobs:
+  redraw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw the page
+        run: python3 render.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Save it
+        run: |
+          git add -A README.md panels stats.json
+          git diff --cached --quiet && exit 0
+          git config user.name "${{ github.actor }}"
+          git config user.email "${{ github.actor_id }}+${{ github.actor }}@users.noreply.github.com"
+          git commit -m "Redraw profile"
+          git pull --rebase --quiet
+          git push
