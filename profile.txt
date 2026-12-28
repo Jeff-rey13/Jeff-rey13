@@ -1,0 +1,100 @@
+# Text for the profile page. Committing a change here redraws the panels.
+# Lines that start with # are notes.
+
+[header]
+name: JEFFREY
+title: Aspiring Hardware/Software Engineer
+tagline: I build software that checks its own answers.
+
+[about]
+I'm Jeffrey, a student at Nanyang Technological University (NTU), Singapore, and an aspiring computer engineer.
+
+I enjoy learning how things work under the hood and turning ideas into working projects. My work covers software, AI, data and security, with hardware next.
+
+I'm open to collaborating, learning from others and taking on new challenges. Let's connect on LinkedIn.
+
+[contact]
+LinkedIn: https://www.linkedin.com/in/noel-jeffrey-a2716230a
+Email: noeljeffrey28@gmail.com
+Instagram: https://www.instagram.com/jeffryx._
+
+[skills]
+Languages: Python, TypeScript, JavaScript, Java, C, C++
+Frontend: React, Next.js, Tailwind CSS, Vite, HTML, CSS
+Backend: FastAPI, Hono, Supabase
+AI / ML: Ollama, PyTorch, CLIP, scikit-learn
+Data: SQL, PostgreSQL, DuckDB, SQLite
+Security: OWASP ZAP, Nuclei, Burp Suite
+Tools: Git, Docker, GitHub Actions, Playwright, pytest
+
+# Blank line between projects.
+# Icons: book, shield, plane, ship, eye, pin, clock
+[projects]
+name: GAKUSEI
+icon: book
+score: 483 of 500
+result: right passages found
+about: Answers questions about your documents. Code checks every quote is on the page it cites.
+tech: Python, FastAPI, Next.js
+link: https://github.com/Jeff-rey13/Project-Gakusei-
+
+name: SQUAWK
+icon: shield
+score: 5 of 5
+result: planted flaws found
+about: A security scanner for airline APIs that refuses any target you haven't proven you own.
+tech: Python, Docker, Nuclei
+link: https://github.com/Jeff-rey13/Project-Cyber
+
+name: NIMBUS AIR
+icon: plane
+score: 5 of 5
+result: flaws closed in secure mode
+about: The fake airline Squawk trains on. Broken on purpose, with a fix for every flaw.
+tech: Python, FastAPI, pytest
+link: https://github.com/Jeff-rey13/Project-Cyber/tree/main/target-plane/nimbus-air
+
+name: SPARKS
+icon: ship
+score: 120 of 120
+result: planted errors caught
+about: Reads the reports ships email to shore, catches bad data and tracks fuel use.
+tech: Python, TypeScript, DuckDB
+link: https://github.com/Jeff-rey13/Project-Sparks
+
+name: AI DETECTOR
+icon: eye
+score: 5036 of 5072
+result: test images judged right
+about: Tells real photos from AI ones, even after blur. Team entry for TikTok TechJam 2026.
+tech: Python, PyTorch, CLIP
+link: https://github.com/mxhxmza/ai_img_detector
+
+name: PLAN ROOM
+icon: pin
+score: 307 of 307
+result: HDB blocks put on the map
+about: Finds land survey plans across Singapore by place and date. The survey jobs are simulated.
+tech: JavaScript, Supabase, Leaflet
+link: https://jeff-rey13.github.io/Project-1/
+
+# Rows under the project cards.
+[more projects]
+name: Clockwell
+about: Attendance, leave and claims for small companies
+link: https://github.com/Jeff-rey13/Clockwell-Solutions-
+
+# States: ACTIVE, NEXT, LOCKED, DONE
+[quests]
+ACTIVE: Clockwell: last stage of testing before pilots
+ACTIVE: Plan Room: moving to its own backend
+NEXT: Ship a first hardware project
+LOCKED: Boss fight: land an engineering role
+
+[footer]
+text: INSERT COIN TO CONTINUE
+
+# Repos counted in the language chart and commit log. Only these ever appear by name.
+[stats]
+username: Jeff-rey13
+repos: Project-Gakusei-, Project-Cyber, Project-Sparks, Project-1, Clockwell-Solutions-
